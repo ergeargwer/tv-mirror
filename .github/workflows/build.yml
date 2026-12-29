@@ -57,7 +57,7 @@ jobs:
         run: scripts/test-native.sh
 
       - name: Unit tests, lint and the app
-        run: ./gradlew --no-daemon testDebugUnitTest lintDebug assembleDebug
+        run: ./gradlew --no-daemon -Pabis=armeabi-v7a testDebugUnitTest lintDebug assembleDebug
 
       - name: Keep the lint report
         if: always()
