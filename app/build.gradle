@@ -31,8 +31,8 @@ android {
         // Android 7.1: older Android TVs and Fire TV sticks (Fire OS 6). Keep in step with scripts/build-openssl.sh.
         minSdk 25
         targetSdk 34
-        versionCode 2
-        versionName '0.2'
+        versionCode 3
+        versionName '0.2.1'
         if (!abiSplits) {
             ndk {
                 abiFilters(*abis)

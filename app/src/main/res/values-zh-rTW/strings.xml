@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Mirror</string>
+    <string name="channel_name">螢幕鏡像接收器</string>
+    <string name="notification_text">已準備好接收螢幕鏡像、音樂和影片</string>
+    <string name="status_ready">TV Mirror 已準備好。\n\n把 iPhone、iPad 或 Mac 的畫面投到電視：開啟「控制中心」→「螢幕鏡像」→ 選 %1$s\n播放音樂或 YouTube 影片：在 App 裡點 AirPlay → 選 %1$s</string>
+    <string name="status_background">不用開啟這個 App，它會在背景隨時待命。</string>
+    <string name="status_open_first">在這台電視上，開始鏡像前請先開啟 TV Mirror，或讓它自動開啟（按下方按鈕設定）。</string>
+    <string name="status_open_first_no_setting">這台電視不允許 App 自動開啟：開始鏡像前請先開啟 TV Mirror。</string>
+    <string name="status_code">請在你的 iPhone、iPad 或 Mac 上輸入這個代碼：</string>
+    <string name="button_code_on">新裝置需要輸入代碼：開</string>
+    <string name="button_code_off">新裝置需要輸入代碼：關</string>
+    <string name="button_forget">忘記已允許的裝置</string>
+    <string name="button_open_by_itself">讓鏡像自動開啟</string>
+    <string name="button_smooth_on">流暢動態（60 fps）：開</string>
+    <string name="button_smooth_off">流暢動態（60 fps）：關</string>
+    <string name="button_links_on">影片連結（YouTube）：開</string>
+    <string name="button_links_off">影片連結（YouTube）：關</string>
+    <string name="devices_forgotten">完成：所有裝置下次連線都要重新輸入代碼。</string>
+    <string name="toast_open_app">TV Mirror 正在等待：開啟它即可看到播放內容。</string>
+    <string name="toast_code">TV Mirror 新裝置代碼：%1$s</string>
+    <string name="toast_pairing_paused">TV Mirror：太多代碼沒有使用，新裝置暫時無法配對。請開啟 TV Mirror 允許新裝置。</string>
+    <plurals name="status_paused">
+        <item quantity="one">太多代碼沒有使用，新裝置 %1$d 分鐘內無法配對。\n\n已允許的裝置仍可連線。</item>
+        <item quantity="other">太多代碼沒有使用，新裝置 %1$d 分鐘內無法配對。\n\n已允許的裝置仍可連線。</item>
+    </plurals>
+    <string name="button_allow_pairing">立即允許新裝置</string>
+    <string name="status_connecting">連線中%1$s…</string>
+    <string name="status_loading_video">影片載入中…</string>
+    <string name="link_paused">已暫停   %1$s</string>
+    <string name="toast_link_failed">這支影片無法在這台電視上播放，請改用螢幕鏡像。</string>
+    <string name="music_untitled">正在播放音樂</string>
+    <string name="music_from">正在播放來自 %1$s 的音樂</string>
+    <string name="music_hint">按 OK 播放或暫停，按左右鍵切換歌曲。</string>
+    <string name="toast_no_remote">電視遙控器無法控制這首音樂，請用你的 iPhone、iPad 或 Mac 操作。</string>
+    <string name="credit">TV Mirror %1$s · 作者 Ronak Shishangia\n以 UxPlay（GPL-3.0）與 Apple 的 ALAC 解碼器（Apache-2.0）為基礎 · 自由軟體，不提供任何保證</string>
+    <string name="status_failed">接收器無法啟動（代碼 %1$d），每 30 秒會自動重試。</string>
+</resources>
