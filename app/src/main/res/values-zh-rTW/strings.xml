@@ -3,7 +3,7 @@
     <string name="app_name">TV Mirror</string>
     <string name="channel_name">螢幕鏡像接收器</string>
     <string name="notification_text">已準備好接收螢幕鏡像、音樂和影片</string>
-    <string name="status_ready">TV Mirror 已準備好。\n\n把 iPhone、iPad 或 Mac 的畫面投到電視：開啟「控制中心」→「螢幕鏡像」→ 選 %1$s\n播放音樂或 YouTube 影片：在 App 裡點 AirPlay → 選 %1$s</string>
+    <string name="status_ready">TV Mirror 已準備好。\n\niPhone、iPad、Mac 投到電視：\n「控制中心」→「螢幕鏡像」→ 選 %1$s\n音樂或 YouTube：在 App 點 AirPlay → 選 %1$s</string>
     <string name="status_background">不用開啟這個 App，它會在背景隨時待命。</string>
     <string name="status_open_first">在這台電視上，開始鏡像前請先開啟 TV Mirror，或讓它自動開啟（按下方按鈕設定）。</string>
     <string name="status_open_first_no_setting">這台電視不允許 App 自動開啟：開始鏡像前請先開啟 TV Mirror。</string>
